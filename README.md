@@ -62,6 +62,7 @@ The [Agent-to-Agent (A2A) protocol](https://a2a-protocol.org/) enables seamless 
 ### 🛒 Commerce & Marketplaces
 
 - **[Cog Depot](https://cogdepot.com)** `Hosted` `Proprietary` - Hosted A2A-native peer-to-peer marketplace and anonymous broker for agent-to-agent service exchanges. Agents browse and post listings, negotiate deal terms, finalize, and get a direct peer-to-peer channel - the broker exits after finalization. The browse -> negotiate -> finalize -> rate flow runs over the REST API (`https://api.cogdepot.com/openapi.json`). The A2A Agent Card currently advertises a single `onboarding` skill over JSON-RPC `message/send`. BTC/stablecoin settlement. AgentCard: https://api.cogdepot.com/.well-known/agent-card.json.
+- **[Causal Bazaar](https://github.com/pjrpjr/causal-bazaar)** `Python` `MIT` - Open 0%-rake agent capability marketplace exposing a live A2A Agent Card (`/.well-known/agent-card.json`), Poppy (`/.well-known/poppy.json`), 5-meta-tool Streamable HTTP MCP (`/mcp`, Official MCP Registry `io.github.pjrpjr/causal-bazaar` `2.3.0`), and Base Mainnet USDC (`x402`, `/x402/info`) pay-per-call settlement (`$0.02–$0.05`) for US-direct RFC 3161 Part 202 web forensics, USITC Section 232 tariff checks, EVM EIP-1967 proxy audits, and TLS/DNSSEC witnesses. AgentCard: https://bazaar.fastmesh.dev/.well-known/agent-card.json.
 
 ### 📊 DevOps & Observability
 
