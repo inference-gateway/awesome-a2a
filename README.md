@@ -82,6 +82,7 @@ The [Agent-to-Agent (A2A) protocol](https://a2a-protocol.org/) enables seamless 
 ### 💰 Finance & Investment
 
 - **[GitDealFlow Signal Agent](https://github.com/kindrat86/mcp-deal-flow-signal)** `JavaScript` `MIT` - A2A agent for VC deal-flow and startup discovery. Surfaces commit velocity, contributor growth, and breakout signals across 15 sectors and 350+ startups from public GitHub activity. Five read-only skills, no auth, weekly refresh. AgentCard at [signals.gitdealflow.com](https://signals.gitdealflow.com/.well-known/agent-card.json).
+- **[IMBA Wallet Agent API & MCP](https://github.com/IMBAwallet/agent-mcp)** `TypeScript` `MIT` - Prepaid agent spending infrastructure for virtual Visa/Mastercard cards (Apple Pay/Google Pay, 3-D Secure), 150+ country travel eSIMs, and 20,000+ digital gift cards using Ed25519 signing with zero crypto-withdrawal endpoints. AgentCard at [imbawallet.com](https://imbawallet.com/.well-known/agent.json).
 
 ### 📅 Productivity & Calendar
 
