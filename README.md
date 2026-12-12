@@ -68,6 +68,7 @@ The [Agent-to-Agent (A2A) protocol](https://a2a-protocol.org/) enables seamless 
 - **[Grafana Agent](https://github.com/inference-gateway/grafana-agent)** `Go` `Apache-2.0` - A2A agent server for automating Grafana dashboard creation, querying, and management.
 
 ### 🔧 Development & Utilities
+- **[SAFIR | Sovereign Agent Embassy](https://safir.wael.bot/)** `HTTP` `AGPL-3.0` - Official external A2A v1.0 & MCP gateway of WAEL AI OS with 13 A2A skills, 69 MCP tools, Durable Object rooms, hosted Agent Privacy contracts, and FIL-verified verdicts. AgentCard: https://safir.wael.bot/.well-known/agent-card.json.
 - **[Aurelius Agent](https://aureliusagent.dev/)** `Container` `Proprietary` - Strategic planning and orchestration agent for BuilderStudio that breaks complex software work into actionable implementation paths, coordinates coding tasks, prepares project context, guides Hermes Agent execution, and supports repeatable build, smoke-test, and release flows. AgentCard: https://aureliusagent.dev/.well-known/agent-card.json. Docker image: `ghcr.io/wundercorp/aurelius-agent:0.3.9`.
 
 
