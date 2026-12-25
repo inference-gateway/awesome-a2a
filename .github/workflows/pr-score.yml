@@ -71,8 +71,8 @@ jobs:
           gh pr view "$PR" --json author,body,files,headRefOid,title > "$d/pr.json"
           gh pr diff "$PR" > "$d/diff"
           awk 'FNR == 1 { pass++ } { url = "" } match($0, /\]\(https?:\/\/[^)]+\)/) { url = substr($0, RSTART, RLENGTH) }
-              pass == 1 { if (/^-.*\*\*\[/ && url != "") removed[url]; next }
-              /^\+.*\*\*\[.*\]\(/ && !(url in removed) { print substr($0, 2) }' "$d/diff" "$d/diff" > "$d/entries"
+              pass == 1 { if (/^-([-*] +|.*\*\*)\[/ && url != "") removed[url]; next }
+              /^\+([-*] +|.*\*\*)\[.*\]\([^#]/ && !(url in removed) { print substr($0, 2) }' "$d/diff" "$d/diff" > "$d/entries"
           count=$(wc -l < "$d/entries" | tr -d ' ')
           echo "count=$count" >> "$GITHUB_OUTPUT"
           if [ "$count" = 0 ]; then echo "No added entry, nothing to score."; exit 0; fi
