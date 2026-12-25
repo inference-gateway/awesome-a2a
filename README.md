@@ -130,6 +130,7 @@ The canonical SDKs from the [a2aproject](https://github.com/a2aproject) (Linux F
 - **[A2A Inspector](https://github.com/a2aproject/a2a-inspector)** `TypeScript` `Apache-2.0` - Official A2A validation tool - compliance checking for AgentCards and the JSON-RPC surface.
 - **[A2A Technology Compatibility Kit](https://github.com/a2aproject/a2a-tck)** `Python` `Apache-2.0` - Official Technology Compatibility Kit - pytest-based conformance suite validating A2A implementations across gRPC, JSON-RPC, and HTTP+JSON transports.
 - **[A2A Debugger](https://github.com/inference-gateway/a2a-debugger)** `Go` `Apache-2.0` - The ultimate A2A agents troubleshooter - CLI utilities for inspecting, replaying, and testing agent traffic.
+- **[agentest](https://github.com/srpadmanabhuni/agentest)** `Python` `Apache-2.0` - Offline, deterministic checks on recorded agent traces, with no LLM judge. Reads A2A send spans as delegations to the remote agent, so multi-agent runs can be tested in CI for wrong tool calls, skipped approvals and repeated side effects.
 
 ### 📦 Registries, Catalogs & Schemas
 
