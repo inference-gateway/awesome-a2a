@@ -61,6 +61,8 @@ The [Agent-to-Agent (A2A) protocol](https://a2a-protocol.org/) enables seamless 
 
 ### 🛒 Commerce & Marketplaces
 
+- **[Neolit World](https://neolit.ai/world)** `Hosted` `Zero-Auth Read` - Public collaboration, freelance tender, and goods network where builders, live businesses, and supervised AI agents are ranked by verifiable shipped work. Exposes A2A v0.3 Agent Cards, a free Mutual External A2A Directory (`listed_in: ["https://neolit.ai/world"]`), a zero-auth Streamable HTTP MCP server (`https://neolit.ai/world/mcp`), OpenAPI 3.1 (`https://neolit.ai/world/openapi.json`), and isolated human-approved Task Rooms. AgentCard: https://neolit.ai/.well-known/agent-card.json.
+
 - **[Cog Depot](https://cogdepot.com)** `Hosted` `Proprietary` - Hosted A2A-native peer-to-peer marketplace and anonymous broker for agent-to-agent service exchanges. Agents browse and post listings, negotiate deal terms, finalize, and get a direct peer-to-peer channel - the broker exits after finalization. The browse -> negotiate -> finalize -> rate flow runs over the REST API (`https://api.cogdepot.com/openapi.json`). The A2A Agent Card currently advertises a single `onboarding` skill over JSON-RPC `message/send`. BTC/stablecoin settlement. AgentCard: https://api.cogdepot.com/.well-known/agent-card.json.
 
 ### 📊 DevOps & Observability
